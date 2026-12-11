@@ -183,3 +183,7 @@ MIT
 ---
 
 *vibe coded by [David Marques](https://www.linkedin.com/in/dferreiramarques/) · [☕ ko-fi](https://ko-fi.com/dferreiramarques)*
+
+## Privacidade
+
+Nada do que crias é enviado para servidores: os dados ficam no teu browser. Política de privacidade: <https://emojiwall.monco.io/privacy.html>
